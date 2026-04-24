@@ -41,7 +41,7 @@ i.e, every person maintains a p2p connection with every other person in the room
 1. Clone project
 
 ```
-git clone https://github.com/Ak-Srivastav/MeetFlow.git
+git clone https://github.com/Prasad25j/MeetFlow.git
 ```
 
 ## Manual
